@@ -731,6 +731,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/SinghSwayam/Leetcode/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/SinghSwayam/Leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0190-reverse-bits](https://github.com/SinghSwayam/Leetcode/tree/main/0190-reverse-bits/) | Easy |
+| [0201-bitwise-and-of-numbers-range](https://github.com/SinghSwayam/Leetcode/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
 | [0231-power-of-two](https://github.com/SinghSwayam/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0260-single-number-iii](https://github.com/SinghSwayam/Leetcode/tree/main/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/SinghSwayam/Leetcode/tree/master/0268-missing-number) |
