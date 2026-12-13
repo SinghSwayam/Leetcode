@@ -4,7 +4,7 @@ public:
         int n = tokens.size();
         stack <string> st;
 
-        for(string t : tokens){
+        for(string& t : tokens){
             if(t == "+" || t == "-" || t == "*" || t == "/"){
                 int num2 = stoi(st.top());
                 st.pop();
@@ -32,7 +32,7 @@ public:
                 st.push(t);
             }
         }
-        
+
         return stoi(st.top());
     }
 };
