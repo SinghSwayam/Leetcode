@@ -46,6 +46,48 @@ public:
         return dp[i][j][dir+1] = 1 + min({a, b, c});
     }
 
+    int solveTab(vector<vector<int>>& grid){
+        int n = grid.size();
+        int m = grid[0].size();
+
+        int ans = 0;
+
+        vector<vector<int>> down(n, vector<int>(m, 0));
+        vector<vector<int>> up(n, vector<int>(m, 0));
+
+        for (int i=n-1; i>=0; i--) {
+            for (int j=0; j<m; j++) {
+
+                if (grid[i][j] == 0) continue;
+
+                down[i][j] = 1;
+
+                if (i + 1 < n && j - 1 >= 0 && j + 1 < m) {
+                    down[i][j] += min({ down[i + 1][j - 1], down[i + 1][j], down[i + 1][j + 1] });
+                }
+
+                ans += (down[i][j] - 1);
+            }
+        }
+
+        for (int i=0; i<n; i++) {
+            for (int j=0; j<m; j++) {
+
+                if (grid[i][j] == 0) continue;
+
+                up[i][j] = 1;
+
+                if (i - 1 >= 0 && j - 1 >= 0 && j + 1 < m) {
+                    up[i][j] += min({ up[i - 1][j - 1], up[i - 1][j], up[i - 1][j + 1] });
+                }
+
+                ans += (up[i][j] - 1);
+            }
+        }
+
+        return ans;
+    }
+
     int countPyramids(vector<vector<int>>& grid) {
         int n = grid.size();
         int m = grid[0].size();
@@ -64,19 +106,21 @@ public:
         //     }
         // }
 
-        vector<vector<vector<int>>> dp(n, vector<vector<int>>(m, vector<int>(3, -1)));
-        for(int i=0; i<n; i++){
-            for(int j=0; j<m; j++){
-                if(grid[i][j] == 1){
-                    int down = solveMem(grid, i, j, 1, dp);
-                    int up = solveMem(grid, i, j, -1, dp);
+        // vector<vector<vector<int>>> dp(n, vector<vector<int>>(m, vector<int>(3, -1)));
+        // for(int i=0; i<n; i++){
+        //     for(int j=0; j<m; j++){
+        //         if(grid[i][j] == 1){
+        //             int down = solveMem(grid, i, j, 1, dp);
+        //             int up = solveMem(grid, i, j, -1, dp);
 
-                    ans += (down - 1);
-                    ans += (up - 1);
-                }
-            }
-        }
+        //             ans += (down - 1);
+        //             ans += (up - 1);
+        //         }
+        //     }
+        // }
 
-        return ans;
+        // return ans;
+
+        return solveTab(grid);
     }
 };
