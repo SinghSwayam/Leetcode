@@ -254,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1655-distribute-repeating-integers](https://github.com/SinghSwayam/Leetcode/tree/main/1655-distribute-repeating-integers/) | Hard |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/SinghSwayam/Leetcode/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/SinghSwayam/Leetcode/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/SinghSwayam/Leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SinghSwayam/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/SinghSwayam/Leetcode/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/SinghSwayam/Leetcode/tree/main/2402-meeting-rooms-iii/) | Hard |
@@ -559,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1405-longest-happy-string](https://github.com/SinghSwayam/Leetcode/tree/main/1405-longest-happy-string/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/SinghSwayam/Leetcode/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/SinghSwayam/Leetcode/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/SinghSwayam/Leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/SinghSwayam/Leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SinghSwayam/Leetcode/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SinghSwayam/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
